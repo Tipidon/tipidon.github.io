@@ -199,6 +199,98 @@
 
     .small { font-size: 13px; color: #91a59b; }
 
+/* ==============================
+   SOCIAL MEDIA
+================================ */
+
+.social-links {
+  display: grid;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.social-card {
+  display: flex;
+  align-items: center;
+  padding: 16px 18px;
+  background: linear-gradient(145deg, var(--panel), var(--panel2));
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  color: var(--text);
+  text-decoration: none;
+  transition: .25s ease;
+}
+
+.social-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+  background: linear-gradient(145deg, var(--panel2), var(--panel));
+}
+
+.social-icon {
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: rgba(255,255,255,.04);
+  color: var(--accent2);
+  margin-right: 15px;
+}
+
+.social-icon svg {
+  width: 24px;
+  height: 24px;
+  fill: currentColor;
+}
+
+.social-info {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.4;
+}
+
+.social-info strong {
+  color: var(--text);
+  font-size: 16px;
+}
+
+.social-info span {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.social-arrow {
+  margin-left: auto;
+  color: var(--accent);
+  font-size: 20px;
+  transition: .25s ease;
+}
+
+.social-card:hover .social-arrow {
+  color: var(--accent2);
+  transform: translate(3px, -3px);
+}
+
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+  .social-card {
+    padding: 14px;
+  }
+
+  .social-icon {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+  }
+
+}
     @media (max-width: 650px) {
       nav a { display: none; }
       .hero { min-height: 75vh; padding-top: 70px; }
@@ -359,18 +451,64 @@
   </div>
 </section>
   
-<section>
+<section class="social-section">
   <h2>Follow TIPIDON</h2>
-  <div class="card">
-    <p>
-      <a href="https://x.com/Saliu94149801" target="_blank">𝕏 X — @Saliu94149801</a>
-    </p>
-    <p>
-      <a href="https://www.tiktok.com/@tipidon1" target="_blank">TikTok — @tipidon1</a>
-    </p>
-    <p>
-      <a href="https://www.instagram.com/tipidon211/" target="_blank">Instagram — @tipidon211</a>
-    </p>
+  <p class="social-subtitle">Connect with us across social media</p>
+
+  <div class="social-links">
+
+    <!-- X -->
+    <a href="https://x.com/Saliu94149801" target="_blank" class="social-card x-card">
+      <div class="social-icon">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817-5.963 6.817H1.684l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z"/>
+        </svg>
+      </div>
+
+      <div class="social-info">
+        <strong>X</strong>
+        <span>@Saliu94149801</span>
+      </div>
+
+      <div class="arrow">↗</div>
+    </a>
+
+
+    <!-- TikTok -->
+    <a href="https://www.tiktok.com/@tipidon1" target="_blank" class="social-card tiktok-card">
+      <div class="social-icon">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.26V2h-3.45v13.67a2.91 2.91 0 1 1-2-2.78V9.4a6.34 6.34 0 1 0 5.45 6.27V8.26a8.16 8.16 0 0 0 4.77 1.52V6.69z"/>
+        </svg>
+      </div>
+
+      <div class="social-info">
+        <strong>TikTok</strong>
+        <span>@tipidon1</span>
+      </div>
+
+      <div class="arrow">↗</div>
+    </a>
+
+
+    <!-- Instagram -->
+    <a href="https://www.instagram.com/tipidon211/" target="_blank" class="social-card instagram-card">
+      <div class="social-icon">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="5" ry="5"/>
+          <circle cx="12" cy="12" r="4"/>
+          <circle cx="17.5" cy="6.5" r="1"/>
+        </svg>
+      </div>
+
+      <div class="social-info">
+        <strong>Instagram</strong>
+        <span>@tipidon211</span>
+      </div>
+
+      <div class="arrow">↗</div>
+    </a>
+
   </div>
 </section>
   
